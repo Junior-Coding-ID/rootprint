@@ -1,0 +1,64 @@
+G3 — all six crops plant / grow / harvest:
+  PASS radish seed bought
+  PASS radish plants in Spring
+  PASS radish matures in 2 ticks
+  PASS radish harvests 2
+  PASS pea seed bought
+  PASS pea plants in Spring
+  PASS pea matures in 3 ticks
+  PASS pea harvests 3
+  PASS basil seed bought
+  PASS basil plants in Summer
+  PASS basil matures in 2 ticks
+  PASS basil harvests 2
+  PASS tomato seed bought
+  PASS tomato plants in Summer
+  PASS tomato matures in 3 ticks
+  PASS tomato harvests 3
+  PASS sunflower seed bought
+  PASS sunflower plants in Summer
+  PASS sunflower matures in 4 ticks
+  PASS sunflower harvests 2
+  PASS pumpkin seed bought
+  PASS pumpkin plants in Autumn
+  PASS pumpkin matures in 4 ticks
+  PASS pumpkin harvests 2
+G4 — sim persistence:
+  PASS sweep adds +45 moisture
+  PASS growth tick consumes fertility
+  PASS evaporation applies
+  PASS rootprint +6 same-family tick cost
+  PASS compost +30 fertility
+  PASS empty bed +10 fertility
+G5 — season turn kills out-of-season crops:
+  PASS pea alive at end of Spring
+  PASS pea withered at Summer turn
+  PASS season is Summer on Day 7
+G6 — festival playtest (crate 9/9 before End Day 12):
+  PASS festival crate reached 9/9
+  PASS crate completed by Day 12
+  PASS reward paid (+60 coins, trophy)
+  PASS shot garden checkpoint exists (Day 11)
+  PASS shot soil checkpoint exists (Day 12 morning)
+  PASS shot festival checkpoint exists (9/9)
+  Day 11 garden: crate 7/9, coins 80, day 11
+  Festival: crate 9/9, coins 140, trophy true, day 12
+  PASS garden checkpoint is Day 11, crate 7/9, coins 80
+  PASS soil checkpoint is Day 12 morning, crate still 7/9
+  PASS soil checkpoint shows ripe Sunflower waiting
+  PASS festival checkpoint is Day 12, crate 9/9, coins 140
+  events: TODAY is the Harvest Festival — deliver the crate before End Day! | bed 5: Basil is ripe and waiting (2/2) | bed 6: Sunflower grew to 4/4 | bed 5: Basil WITHERED — Summer is over, Basil only lives in Summer | bed 6: Sunflower WITHERED — Summer is over, Sunflower only lives in Summer | Autumn begins! Pumpkin is the last crop standing.
+G7 — 18-day campaign to final evaluation:
+  PASS autumn shot is Day 17
+  PASS pumpkin growing on Day 17
+  PASS all 3 pumpkins ripe on Day 17
+  PASS campaign ends after Day 18
+  PASS final score computed
+  Final: day 19, coins 197, score 247, trophy true, sweeps used 20/54
+Determinism — two festival runs:
+  PASS festival line byte-identical across runs
+  PASS shot garden deterministic
+  PASS shot soil deterministic
+  PASS shot festival deterministic
+  PASS shot autumn deterministic
+ALL PLAYTESTS PASS
