@@ -1,0 +1,32 @@
+/* ROOTPRINT page chrome — paper and soil, never purple-blue.
+   The canvas is exactly 1280x800; the page must not add a single pixel
+   around it, or headless screenshots clip the right edge. */
+html, body {
+  margin: 0;
+  padding: 0;
+  background: #2e3a24;
+  font-family: Georgia, 'Times New Roman', serif;
+}
+
+.stage {
+  width: 1280px;
+  margin: 0 auto;
+  padding: 0;
+}
+
+#game {
+  display: block;
+  box-sizing: border-box;
+  width: 1280px;
+  height: 800px;
+  background: #f7efdc;
+  border: 3px solid #3d2f1e;
+  border-radius: 6px;
+}
+
+.help {
+  color: #f7efdc;
+  font-size: 14px;
+  line-height: 1.5;
+  margin: 10px 4px 0;
+}
